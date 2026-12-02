@@ -28,6 +28,17 @@ body {
 
     font-size: clamp(0.94rem, 0.88rem + 0.2vw, 1.05rem);
     line-height: 1.6;
+
+    width: min(100% - clamp(1rem, 5vw, 5rem), 1200px);
+
+    margin:
+        clamp(1rem, 4vw, 4rem)
+        auto;
+
+    padding:
+        clamp(1.5rem, 4vw, 4rem);
+
+    background: #fff;
 }
 
 a {
@@ -42,7 +53,7 @@ p {
 /* -----------------------------
    RESUME CONTAINER
 ----------------------------- */
-
+/*
 .resume {
     width: min(100% - clamp(1rem, 5vw, 5rem), 1200px);
 
@@ -55,7 +66,7 @@ p {
 
     background: #fff;
 }
-
+*/
 
 /* -----------------------------
    HERO
