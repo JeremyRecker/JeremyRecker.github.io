@@ -1,3 +1,4 @@
+
 /* -----------------------------
    RESET
 ----------------------------- */
@@ -10,12 +11,17 @@
 
 html {
     font-size: 100%;
+    background: #f2f3f5;
 }
 
 body {
-    margin: 0;
+    width: min(100% - clamp(1rem, 5vw, 5rem), 1200px);
 
-    background: #f2f3f5;
+    margin: clamp(1rem, 4vw, 4rem) auto;
+
+    padding: clamp(1.5rem, 4vw, 4rem);
+
+    background: #fff;
     color: #17191d;
 
     font-family:
@@ -28,17 +34,6 @@ body {
 
     font-size: clamp(0.94rem, 0.88rem + 0.2vw, 1.05rem);
     line-height: 1.6;
-
-    width: min(100% - clamp(1rem, 5vw, 5rem), 1200px);
-
-    margin:
-        clamp(1rem, 4vw, 4rem)
-        auto;
-
-    padding:
-        clamp(1.5rem, 4vw, 4rem);
-
-    background: #fff;
 }
 
 a {
@@ -49,24 +44,6 @@ p {
     margin-top: 0;
 }
 
-
-/* -----------------------------
-   RESUME CONTAINER
------------------------------ */
-/*
-.resume {
-    width: min(100% - clamp(1rem, 5vw, 5rem), 1200px);
-
-    margin:
-        clamp(1rem, 4vw, 4rem)
-        auto;
-
-    padding:
-        clamp(1.5rem, 4vw, 4rem);
-
-    background: #fff;
-}
-*/
 
 /* -----------------------------
    HERO
@@ -446,12 +423,11 @@ h1 {
 
 @media (max-width: 760px) {
 
-    .resume {
+    body {
         width: 100%;
         margin: 0;
 
-        padding:
-            clamp(1.25rem, 5vw, 2.5rem);
+        padding: clamp(1.25rem, 5vw, 2.5rem);
     }
 
     .hero {
